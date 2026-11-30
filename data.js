@@ -1,6 +1,7 @@
 const T={
 ar:{dir:"rtl",man:"الدليل المكتوب",nav:["ابدأ من هنا","الدليل","الشاشات","مهام سريعة","أسئلة"],
 hero:["دفتر ورشة الصيانة. من استلام الجهاز لحد التسليم.","برنامج مجاني لفنيي الصيانة على ويندوز. بياناتك مشفّرة على جهازك، مش على سيرفر حد."],
+heroShot:"الشاشة الرئيسية للبرنامج، بيانات تجريبية",
 badges:["مجاني","ويندوز","بيانات مشفّرة على جهازك","عربي + English"],
 dlOff:"التحميل قريبًا",dlOn:"تحميل النسخة",ver:"النسخة",
 startH:"ابدأ من هنا",startP:"أول مرة تفتح البرنامج؟ دي الخطوات بالترتيب. أهم نقطة الأولى.",
@@ -34,6 +35,7 @@ faq:[["هل البرنامج مجاني؟","نعم."],["ينفع أغير الع
 ft:"1500GB لخدمات الاستضافة · shadotech@1500gb.com · © 2026",ph:"مكان لقطة الشاشة"},
 en:{dir:"ltr",man:"Written guide",nav:["Start here","Step by step","Screens","Quick tasks","FAQ"],
 hero:["Your repair shop ledger. From device intake to handover.","A free Windows app for repair technicians. Your data is encrypted on your PC, not on anyone's server."],
+heroShot:"The app's main screen - demo data",
 badges:["Free","Windows","Encrypted data on your PC","Arabic + English"],
 dlOff:"Download coming soon",dlOn:"Download this version",ver:"Version",
 startH:"Start here",startP:"First time opening the app? Here are the steps in order. The first one matters most.",
