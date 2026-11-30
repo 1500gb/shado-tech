@@ -1,7 +1,7 @@
 <!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Shado Tech - Guide</title>
 <style>body{font-family:"Segoe UI",Tahoma,Arial;max-width:860px;margin:auto;padding:24px;line-height:1.9;color:#17202f}h1,h2{color:#0c8f73}h2{border-bottom:2px solid #dde3ee;padding-bottom:4px;margin-top:36px}h3{margin:22px 0 4px}img{width:100%;border:1px solid #ccd;border-radius:8px;margin:8px 0;break-inside:avoid}.bar{display:flex;gap:10px;margin-bottom:16px}button,a.b{border:1px solid #ccd;border-radius:8px;padding:4px 12px;background:#fff;cursor:pointer;color:#17202f;text-decoration:none;font:inherit}@media print{.bar{display:none}h2{break-after:avoid}}</style></head><body>
 <div class="bar"><a class="b" href="index.html" id="home"></a><button id="lg">EN</button><button onclick="print()" id="pr"></button></div><div id="app"></div>
-<script src="imgs.js"></script><script src="data.js"></script><script>
+<script src="imgs.js"></script><script src="imgs1.js"></script><script src="imgs2.js"></script><script src="imgs3.js"></script><script src="data.js"></script><script>
 let L=localStorage.l||"ar";const VERSION="v0.4 \u00b7 B5bo-1009";
 function img(k,alt){return `<img alt="${alt}" src="${fix(`img/${k}-${L}.webp`)}" onerror="if(!this.dataset.t){this.dataset.t=1;this.src='img/${k}-${L=='ar'?'en':'ar'}.webp'}else this.remove()">`}
 function render(){const t=T[L];document.documentElement.lang=L;document.documentElement.dir=t.dir;home.textContent=L=="ar"?"\u2190 الصفحة الرئيسية":"Home \u2192";pr.textContent=L=="ar"?"طباعة / PDF":"Print / PDF";lg.textContent=L=="ar"?"EN":"عربي";
