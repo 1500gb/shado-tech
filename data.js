@@ -1,5 +1,5 @@
 const T={
-ar:{dir:"rtl",man:"الدليل المكتوب",nav:["ابدأ من هنا","الشاشات","مهام سريعة","أسئلة"],
+ar:{dir:"rtl",man:"الدليل المكتوب",nav:["ابدأ من هنا","الدليل","الشاشات","مهام سريعة","أسئلة"],
 hero:["دفتر ورشة الصيانة. من استلام الجهاز لحد التسليم.","برنامج مجاني لفنيي الصيانة على ويندوز. بياناتك مشفّرة على جهازك، مش على سيرفر حد."],
 badges:["مجاني","ويندوز","بيانات مشفّرة على جهازك","عربي + English"],
 dlOff:"التحميل قريبًا",dlOn:"تحميل النسخة",ver:"النسخة",
@@ -32,7 +32,7 @@ why:[["للفني أولًا","مصمم حوالين شغل الفني."],["مج
 faqH:"أسئلة قبل ما تبدأ",
 faq:[["هل البرنامج مجاني؟","نعم."],["ينفع أغير العملة بعدين؟","لا بعد أول حركة مالية. لو محتاج عملة تانية بتعمل دفتر منفصل."],["نسيت كلمة السر؟","استخدم كود الاسترجاع. لو ما عملتوش، البرنامج بيفكرك تعمله."],["بياناتي فين؟","على جهازك، مشفّرة."],["ينفع أرجّع نسخة؟","نعم، الاسترجاع بيستبدل البيانات الحالية بالكامل، وبيتعمل نسخة تلقائية قبل ما يبدأ."],["عندي مشكلة أو اقتراح؟","استخدم الزر داخل البرنامج أو راسلنا على shadotech@1500gb.com."]],
 ft:"1500GB لخدمات الاستضافة · shadotech@1500gb.com · © 2026",ph:"مكان لقطة الشاشة"},
-en:{dir:"ltr",man:"Written guide",nav:["Start here","Screens","Quick tasks","FAQ"],
+en:{dir:"ltr",man:"Written guide",nav:["Start here","Step by step","Screens","Quick tasks","FAQ"],
 hero:["Your repair shop ledger. From device intake to handover.","A free Windows app for repair technicians. Your data is encrypted on your PC, not on anyone's server."],
 badges:["Free","Windows","Encrypted data on your PC","Arabic + English"],
 dlOff:"Download coming soon",dlOn:"Download this version",ver:"Version",
