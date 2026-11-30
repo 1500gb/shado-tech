@@ -3,7 +3,7 @@
 <div class="bar"><a class="b" href="index.html" id="home"></a><button id="lg">EN</button><button id="th"></button><button onclick="print()" id="pr"></button></div><div id="app"></div>
 <script src="imgs.js"></script><script src="imgs1.js"></script><script src="imgs2.js"></script><script src="imgs3.js"></script><script src="imgs4.js"></script><script src="imgs5.js"></script><script src="imgs6.js"></script><script src="imgs7.js"></script><script src="imgs8.js"></script><script src="imgs9.js"></script><script src="imgs10.js"></script><script src="imgs11.js"></script><script src="imgs12.js"></script><script src="imgs13.js"></script><script src="imgs14.js"></script><script src="imgs15.js"></script><script src="imgs16.js"></script><script src="imgs17.js"></script><script src="imgs18.js"></script><script src="imgs19.js"></script><script src="data.js"></script><script>
 let L=localStorage.l||"ar",TH=localStorage.t||"dark";const VERSION="v0.4 \u00b7 B5bo-1009";
-function img(k,alt){return `<img alt="${alt}" src="${(window.__I&&window.__I[k+"-"+L])||`img/${k}-${L}.webp`}" onerror="this.remove()">`}
+function img(k,alt){return `<img alt="${alt}" src="${(window.__I&&(window.__I[k+"-"+L]||window.__I[k+"-"+L+".webp"]))||`img/${k}-${L}.webp`}" onerror="this.remove()">`}
 function applyTh(){document.documentElement.dataset.theme=TH;th.textContent=TH=="dark"?"\u2600":"\u263E"}
 function render(){applyTh();const t=T[L];document.documentElement.lang=L;document.documentElement.dir=t.dir;home.textContent=L=="ar"?"\u2190 الصفحة الرئيسية":"Home \u2192";pr.textContent=L=="ar"?"طباعة / PDF":"Print / PDF";lg.textContent=L=="ar"?"EN":"عربي";
 let n=0;let h=`<h1>Shado Tech</h1><p>${t.hero[0]}<br>${t.ver}: ${VERSION}</p><h2>${++n}. ${t.startH}</h2><p>${t.startP}</p>`;
