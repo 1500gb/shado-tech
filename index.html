@@ -56,7 +56,7 @@ const ids=["start","guide","screens","tasks","faq"];nav.innerHTML=t.nav.map((n,i
 let h=`<section class="hero"><h1>Shado Tech</h1><h1 style="font-size:1.5rem;margin-top:8px">${t.hero[0]}</h1><p>${t.hero[1]}</p>
 <div class="badges">${t.badges.map(b=>`<span>${b}</span>`).join("")}</div>
 ${DL_URL?`<a class="dl on" href="${DL_URL}">${t.dlOn}</a>`:`<button class="dl" disabled>${t.dlOff}</button>`}
-<div style="color:var(--mut);margin-top:8px">${t.ver}: ${VERSION}</div>${SHA256?`<div dir="ltr" style="font:12px monospace;color:var(--mut)">SHA-256: ${SHA256}</div>`:""}</section>
+<div style="color:var(--mut);margin-top:8px">${t.ver}: ${VERSION}</div>${SHA256?`<div dir="ltr" style="font:12px monospace;color:var(--mut)">SHA-256: ${SHA256}</div>`:""}<div style="max-width:900px;margin:26px auto 0">${shot("step-06",t.heroShot)}</div></section>
 <h2 id="start">${t.startH}</h2><p>${t.startP}</p><ol class="steps">${t.start.map((s,i)=>`<li class="${i?"":"first"}"><b>${s[0]}</b><div>${s[1]}</div>${s[3].map(k=>shot(k,s[2])).join("")}</li>`).join("")}</ol>
 ${guideHtml()}<h2 id="screens">${t.galH}</h2><p>${t.galP}</p><div class="gal">${t.gal.map((g,i)=>`<div class="card"><h3>${g[0]}</h3><div>${g[1]}</div>${shot("gal-"+(i+1),g[0])}${g[2].length?`<details><summary>${L=="ar"?"التفاصيل":"Details"}</summary><ul>${g[2].map(x=>`<li>${x}</li>`).join("")}</ul></details>`:""}</div>`).join("")}</div>
 <h2 id="tasks">${t.tasksH}</h2>${t.tasks.map(x=>`<div class="card"><b>${x[0]}</b><div>${x[1]}</div></div>`).join("")}
