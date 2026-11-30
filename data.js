@@ -38,7 +38,7 @@ badges:["Free","Windows","Encrypted data on your PC","Arabic + English"],
 dlOff:"Download coming soon",dlOn:"Download this version",ver:"Version",
 startH:"Start here",startP:"First time opening the app? Here are the steps in order. The first one matters most.",
 start:[
-["First sign-in: create your account","Enter a login name (it is not printed on receipts) and a password of 8 to 12 English characters: letters, numbers and symbols, no Arabic letters. Confirm it, read the warning and tick the required checkbox, then press Create and open.","First sign-in screen",["step-02"]],
+["First sign-in: create your account","Enter a login name (it is not printed on receipts) and a password of 8 to 12 English characters: letters, numbers and symbols, no Arabic letters. Confirm it, read the warning and tick the required checkbox, then press Create and open. First-run screens are shown in the Arabic interface only, so this step has no English screenshot.","First sign-in screen",["step-02"]],
 ["Choose your currency","After the first sign-in the app asks for the ledger currency. You choose it once. After the first money entry it cannot be changed, and another currency needs a separate ledger. Choose carefully.","Currency choice screen",["step-01"]],
 ["Create the recovery code","The main screen shows a notice that no recovery code exists. Press Create recovery code, enter your current password, and the code appears. Write it on paper, keep it away from the PC, and retype it to confirm. If you forget your password, this code is your only other way in.","Recovery code",["step-04a","step-04b-pre","step-04b"]],
 ["Set auto-lock","Pick 5, 15 or 30 minutes, or never. Default is 15. There is also a manual lock button.","Lock settings",["start-4"]],
