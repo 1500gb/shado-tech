@@ -30,13 +30,13 @@ img.shot{border-style:solid;cursor:zoom-in;width:100%;height:auto}
 @media(max-width:560px){.gal{grid-template-columns:1fr}.hero h1{font-size:1.8rem}}
 .gal .card h3{margin:0 0 4px}.gal ul{margin:6px 0;padding-inline-start:20px;color:var(--mut)}
 .tip{border-inline-start:4px solid var(--ac);padding:4px 12px;color:var(--mut);margin-top:8px}
-details{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 18px;margin:10px 0}summary{cursor:pointer;font-weight:600}
+.card details{border:0;padding:4px 0;margin:6px 0;background:none}details{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 18px;margin:10px 0}summary{cursor:pointer;font-weight:600}
 footer{text-align:center;color:var(--mut);border-top:1px solid var(--bd);padding:26px 10px;font-size:.9rem}
 #lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;place-items:center;z-index:9}#lb img{max-width:94%;max-height:92%}
 @media print{header,#lb{display:none}}
 </style></head><body>
 <header><b>Shado Tech</b><nav id="nav"></nav>
-<a id="man" href="manual.html"></a><button class="tg" id="th">◐</button><button class="tg" id="lg">EN</button></header>
+<a id="man" href="manual.html"></a><a id="hdl" class="dl on" style="margin:0;padding:5px 16px;font-size:.9rem;border-radius:8px"></a><button class="tg" id="th">◐</button><button class="tg" id="lg">EN</button></header>
 <main id="app"></main>
 <footer id="ft"></footer><div id="lb" onclick="this.style.display='none'"><img alt=""></div>
 <script src="imgs.js"></script><script src="imgs1.js"></script><script src="imgs2.js"></script><script src="imgs3.js"></script><script src="data.js"></script>
@@ -49,18 +49,19 @@ let L=localStorage.l||"ar",TH=localStorage.t||"dark";
 const IMG=(k)=>`img/${k}.webp`; // screenshots named start-1..5, gal-1..9
 function shot(k,label){return `<div class="shot" data-k="${k}">${T[L].ph}: ${label}</div>`}
 function render(){const t=T[L];document.documentElement.lang=L;document.documentElement.dir=t.dir;document.documentElement.dataset.theme=TH;
-lg.textContent=L=="ar"?"EN":"عربي";man.textContent=t.man;
+lg.textContent=L=="ar"?"EN":"عربي";hdl.style.display=DL_URL?"":"none";hdl.href=DL_URL;hdl.textContent=T[L].dlOn+" · v0.4";man.textContent=t.man;
 const ids=["start","screens","tasks","faq"];nav.innerHTML=t.nav.map((n,i)=>`<a href="#${ids[i]}">${n}</a>`).join("");
 let h=`<section class="hero"><h1>Shado Tech</h1><h1 style="font-size:1.5rem;margin-top:8px">${t.hero[0]}</h1><p>${t.hero[1]}</p>
 <div class="badges">${t.badges.map(b=>`<span>${b}</span>`).join("")}</div>
 ${DL_URL?`<a class="dl on" href="${DL_URL}">${t.dlOn}</a>`:`<button class="dl" disabled>${t.dlOff}</button>`}
 <div style="color:var(--mut);margin-top:8px">${t.ver}: ${VERSION}</div>${SHA256?`<div dir="ltr" style="font:12px monospace;color:var(--mut)">SHA-256: ${SHA256}</div>`:""}</section>
 <h2 id="start">${t.startH}</h2><p>${t.startP}</p><ol class="steps">${t.start.map((s,i)=>`<li class="${i?"":"first"}"><b>${s[0]}</b><div>${s[1]}</div>${shot("start-"+(i+1),s[2])}</li>`).join("")}</ol>
-<h2 id="screens">${t.galH}</h2><p>${t.galP}</p><div class="gal">${t.gal.map((g,i)=>`<div class="card"><h3>${g[0]}</h3><div>${g[1]}</div>${shot("gal-"+(i+1),g[0])}<ul>${g[2].map(x=>`<li>${x}</li>`).join("")}</ul></div>`).join("")}</div>
+<h2 id="screens">${t.galH}</h2><p>${t.galP}</p><div class="gal">${t.gal.map((g,i)=>`<div class="card"><h3>${g[0]}</h3><div>${g[1]}</div>${shot("gal-"+(i+1),g[0])}${g[2].length?`<details><summary>${L=="ar"?"التفاصيل":"Details"}</summary><ul>${g[2].map(x=>`<li>${x}</li>`).join("")}</ul></details>`:""}</div>`).join("")}</div>
 <h2 id="tasks">${t.tasksH}</h2>${t.tasks.map(x=>`<div class="card"><b>${x[0]}</b><div>${x[1]}</div></div>`).join("")}
 <h2>${t.whyH}</h2><div class="gal">${t.why.map(x=>`<div class="card"><b>${x[0]}</b><div style="color:var(--mut)">${x[1]}</div></div>`).join("")}</div>
 <h2 id="faq">${t.faqH}</h2>${t.faq.map(x=>`<details><summary>${x[0]}</summary><p>${x[1]}</p></details>`).join("")}`;
 app.innerHTML=h;ft.textContent=t.ft;
-document.querySelectorAll(".shot[data-k]").forEach(d=>{const i=new Image();i.onload=()=>{i.className="shot";i.alt=d.textContent;i.onclick=()=>{lb.querySelector("img").src=i.src;lb.style.display="grid"};d.replaceWith(i)};const alt=[`img/${d.dataset.k}-${L=='ar'?'en':'ar'}.webp`,IMG(d.dataset.k)];i.onerror=()=>{if(alt.length)i.src=alt.shift()};i.src=`img/${d.dataset.k}-${L}.webp`})}
-lg.onclick=()=>{L=L=="ar"?"en":"ar";localStorage.l=L;render()};th.onclick=()=>{TH=TH=="dark"?"light":"dark";localStorage.t=TH;render()};render();
+document.querySelectorAll(".shot[data-k]").forEach(d=>{const i=new Image();i.onload=()=>{i.className="shot";i.alt=d.textContent;i.onclick=()=>{lb.querySelector("img").src=i.src;lb.style.display="grid"};d.replaceWith(i)};const alt=[`img/${d.dataset.k}-${L=='ar'?'en':'ar'}.webp`,IMG(d.dataset.k)];i.onerror=()=>{if(alt.length)i.src=alt.shift();else d.style.display='none'};i.src=`img/${d.dataset.k}-${L}.webp`})}
+function keepPos(f){const q=()=>[...document.querySelectorAll("#app h2,#app h3,#app .card,#app .steps>li,#app details")];let a=q(),k=a.findIndex(e=>e.getBoundingClientRect().bottom>70),off=k>=0?a[k].getBoundingClientRect().top:0;f();const go=()=>{const b=q()[k];if(b)scrollBy(0,b.getBoundingClientRect().top-off)};go();setTimeout(go,300);setTimeout(go,1200)}
+lg.onclick=()=>{keepPos(()=>{L=L=="ar"?"en":"ar";localStorage.l=L;render()})};th.onclick=()=>{TH=TH=="dark"?"light":"dark";localStorage.t=TH;render()};render();
 </script></body></html>
