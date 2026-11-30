@@ -66,4 +66,5 @@ app.innerHTML=h;ft.textContent=t.ft;
 document.querySelectorAll(".shot[data-k]").forEach(d=>{const i=new Image();i.onload=()=>{i.className="shot";i.alt=d.textContent;i.onclick=()=>{lb.querySelector("img").src=i.src;lb.style.display="grid"};d.replaceWith(i)};const alt=[];i.onerror=()=>{if(alt.length)i.src=alt.shift();else d.style.display='none'};i.src=(window.__I&&window.__I[d.dataset.k+"-"+L])||`img/${d.dataset.k}-${L}.webp`})}
 function keepPos(f){const q=()=>[...document.querySelectorAll("#app h2,#app h3,#app .card,#app .steps>li,#app details")];let a=q(),k=a.findIndex(e=>e.getBoundingClientRect().bottom>70),off=k>=0?a[k].getBoundingClientRect().top:0;f();const go=()=>{const b=q()[k];if(b)scrollBy(0,b.getBoundingClientRect().top-off)};go();setTimeout(go,300);setTimeout(go,1200)}
 lg.onclick=()=>{keepPos(()=>{L=L=="ar"?"en":"ar";localStorage.l=L;render()})};th.onclick=()=>{TH=TH=="dark"?"light":"dark";localStorage.t=TH;render()};matchMedia("(max-width:700px)").onchange=()=>render();render();
-</script></body></html>
+</script><script data-goatcounter="https://shadotech.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>
