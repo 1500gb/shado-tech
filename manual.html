@@ -11,5 +11,6 @@ h+=`<h2>${++n}. ${t.galH}</h2>`+t.gal.map((g,i)=>`<h3>${n}.${i+1} ${g[0]}</h3><p
 h+=`<h2>${++n}. ${t.tasksH}</h2>`+t.tasks.map(x=>`<h3>${x[0]}</h3><p>${x[1]}</p>`).join("");
 h+=`<h2>${++n}. ${t.faqH}</h2>`+t.faq.map(x=>`<h3>${x[0]}</h3><p>${x[1]}</p>`).join("");
 h+=`<hr><p>${t.ft}</p>`;app.innerHTML=h}
-lg.onclick=()=>{L=L=="ar"?"en":"ar";localStorage.l=L;render()};render();
+function keepPos(f){const q=()=>[...document.querySelectorAll("#app h2,#app h3,#app .card,#app .steps>li,#app details")];let a=q(),k=a.findIndex(e=>e.getBoundingClientRect().bottom>70),off=k>=0?a[k].getBoundingClientRect().top:0;f();const go=()=>{const b=q()[k];if(b)scrollBy(0,b.getBoundingClientRect().top-off)};go();setTimeout(go,300);setTimeout(go,1200)}
+lg.onclick=()=>{keepPos(()=>{L=L=="ar"?"en":"ar";localStorage.l=L;render()})};render();
 </script></body></html>
