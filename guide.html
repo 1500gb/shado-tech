@@ -88,9 +88,9 @@ footer{text-align:center;color:var(--mut);border-top:1px solid var(--bd);padding
 const PAGE="guide";
 const VERSION="v0.4 · B5bo-1009"; // replaced with the real build number on release
 const RELEASE_APPROVED=true; // set true ONLY after Shado approves the exact build
-const DL_URL=RELEASE_APPROVED?"https://github.com/1500gb/shado-tech/releases/download/v0.4-B5bo-1009/ShadoTech-1009BO-GATE.exe":""; // GitHub Release link; empty = inactive
+const DL_URL=RELEASE_APPROVED?"https://github.com/1500gb/shado-tech/releases/latest/download/ShadoTech-Setup.exe":""; // GitHub Release link; empty = inactive
 window.SHADO_DL=DL_URL;
-const SHA256="497ad0516acd1834264a0fd34bb709094b28c06a6f9352276ebb93bd2aa9e89b"; // shown under the button when set
+const SHA256="69c8a60e63dfc3cc848ddd575098fbfb1e83cca8c6877e41873c5ee681c31c6e"; // shown under the button when set
 let L=localStorage.l||"ar",TH=localStorage.t||"dark";
 const TASKIMG=[["step-08c","step-09"],["step-13","step-14"],["step-21","step-21c"],["step-29","step-30"],["step-25"],["step-33"]];
 function shot(k,label){return `<div class="shot" data-k="${k}" style="display:none">${T[L].ph}: ${label}</div>`}
@@ -111,7 +111,7 @@ function homeHtml(t){return `<section class="hero"><h1>Shado Tech</h1><p class="
 <p style="margin-top:18px">${t.hero[1]}</p>
 <div class="badges">${t.badges.map(b=>`<span>${b}</span>`).join("")}</div>
 <div class="ctas">${DL_URL?`<a class="dl on" href="${DL_URL}">${t.dlOn}</a>`:`<button class="dl" disabled>${t.dlOff}</button>`}<a class="dl ghost" href="screens.html">${t.galH}</a></div>
-<div style="color:var(--mut);margin-top:8px">${t.ver}: ${VERSION}</div>${SHA256?`<div dir="ltr" style="font:12px monospace;color:var(--mut)">SHA-256: ${SHA256}</div>`:""}</section>
+${SHA256?`<div dir="ltr" style="font:12px monospace;color:var(--mut)">SHA-256: ${SHA256}</div>`:""}</section>
 <h2>${L=="ar"?"أقسام الموقع":"Site sections"}</h2>
 <div class="seccards">${secs(t).map(s=>`<a class="seccard" href="${s[1]}"><b>${s[0]}</b><span>${s[2]}</span></a>`).join("")}</div>
 <h2>${t.whyH}</h2><div class="gal">${t.why.map(x=>`<div class="card"><b>${x[0]}</b><div style="color:var(--mut)">${x[1]}</div></div>`).join("")}</div>`}
