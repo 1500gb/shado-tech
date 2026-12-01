@@ -1,13 +1,20 @@
 <!doctype html>
 <html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Shado Tech | دفتر ورشة الصيانة، من استلام الجهاز لحد التسليم</title>
-<meta name="description" content="Shado Tech: برنامج مجاني لفنيي الصيانة على ويندوز. دفتر ورشة الصيانة من استلام الجهاز لحد التسليم، وبياناتك مشفّرة على جهازك. Free Windows app for repair shops, Arabic + English.">
+<title>Shado Tech | برنامج حسابات ورشة صيانة ودفتر ديون العملاء</title>
+<meta name="description" content="Shado Tech: برنامج صيانة موبايل مجاني لفنيي الصيانة على ويندوز. برنامج دفتر ورشة صيانة كامل: تذكرة صيانة وإيصال استلام جهاز، حسابات وديون العملاء، وبياناتك مشفّرة على جهازك. Free Windows app for repair shops, Arabic + English.">
 <link rel="canonical" href="https://shadotech.1500gb.com/">
+<link rel="alternate" hreflang="ar" href="https://shadotech.1500gb.com/">
+<link rel="alternate" hreflang="en" href="https://shadotech.1500gb.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://shadotech.1500gb.com/">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Shado Tech"><meta property="og:url" content="https://shadotech.1500gb.com/">
-<meta property="og:title" content="Shado Tech | دفتر ورشة الصيانة"><meta property="og:description" content="برنامج مجاني لفنيي الصيانة على ويندوز. A free Windows app for repair technicians, Arabic + English.">
+<meta property="og:locale" content="ar_AR"><meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Shado Tech | برنامج إدارة ورشة صيانة"><meta property="og:description" content="برنامج صيانة موبايل مجاني على ويندوز: دفتر ورشة صيانة، تذاكر وإيصالات، وحسابات وديون العملاء. A free Windows app for repair technicians.">
+<meta property="og:image" content="https://shadotech.1500gb.com/img/og-image-1200x630.png"><meta property="og:image:secure_url" content="https://shadotech.1500gb.com/img/og-image-1200x630.png"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Shado Tech: دفتر ورشة الصيانة على ويندوز">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Shado Tech | برنامج إدارة ورشة صيانة"><meta name="twitter:description" content="برنامج صيانة موبايل مجاني على ويندوز: دفتر ورشة صيانة، تذاكر وإيصالات، وحسابات وديون العملاء. A free Windows app for repair technicians."><meta name="twitter:image" content="https://shadotech.1500gb.com/img/og-image-1200x630.png"><meta name="twitter:image:alt" content="Shado Tech: دفتر ورشة الصيانة على ويندوز">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Shado Tech","url":"https://shadotech.1500gb.com/","applicationCategory":"BusinessApplication","operatingSystem":"Windows","inLanguage":["ar","en"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free Windows app for repair technicians: a repair shop ledger from device intake to handover. Data is encrypted on your PC."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"هل البرنامج مجاني؟","acceptedAnswer":{"@type":"Answer","text":"نعم."}},{"@type":"Question","name":"ينفع أغير العملة بعدين؟","acceptedAnswer":{"@type":"Answer","text":"لا بعد أول حركة مالية. لو محتاج عملة تانية بتعمل دفتر منفصل."}},{"@type":"Question","name":"نسيت كلمة السر؟","acceptedAnswer":{"@type":"Answer","text":"استخدم كود الاسترجاع. لو ما عملتوش، البرنامج بيفكرك تعمله."}},{"@type":"Question","name":"بياناتي فين؟","acceptedAnswer":{"@type":"Answer","text":"على جهازك، مشفّرة."}},{"@type":"Question","name":"ينفع أرجّع نسخة؟","acceptedAnswer":{"@type":"Answer","text":"نعم، الاسترجاع بيستبدل البيانات الحالية بالكامل، وبيتعمل نسخة تلقائية قبل ما يبدأ."}},{"@type":"Question","name":"عندي مشكلة أو اقتراح؟","acceptedAnswer":{"@type":"Answer","text":"استخدم الزر داخل البرنامج أو راسلنا على shadotech@1500gb.com."}}]}</script>
 <style>
 :root{--bg:#0f1420;--card:#171e2e;--tx:#e8edf7;--mut:#9aa6bd;--ac:#35c2a1;--bd:#263048}
 [data-theme=light]{--bg:#f5f7fb;--card:#fff;--tx:#17202f;--mut:#5b6678;--ac:#0c8f73;--bd:#dde3ee}
@@ -56,7 +63,7 @@ window.SHADO_DL=DL_URL;
 const SHA256="497ad0516acd1834264a0fd34bb709094b28c06a6f9352276ebb93bd2aa9e89b"; // shown under the button when set
 let L=localStorage.l||"ar",TH=localStorage.t||"dark";
 const IMG=(k)=>`img/${k}.webp`; // screenshots named start-1..5, gal-1..9
-function shot(k,label){return `<div class="shot" data-k="${k}">${T[L].ph}: ${label}</div>`}
+function shot(k,label){return `<div class="shot" data-k="${k}" style="display:none">${T[L].ph}: ${label}</div>`}
 function guideHtml(){const g=G[L];let N=0;return `<h2 id="guide">${g.h}</h2><p>${g.p}</p>`+g.groups.map(gr=>`<h3>${gr[0]}</h3><ol class="steps" style="list-style:none;padding:0">${gr[1].map(s=>`<li id="step-${s[0]}" class="card"><b>${String(++N).padStart(2,"0")}. ${s[1]}</b><div>${s[2]}</div>${shot("step-"+String(s[0]).padStart(2,"0"),s[1])}</li>`).join("")}</ol>`).join("")}
 function render(){const t=T[L];document.documentElement.lang=L;document.documentElement.dir=t.dir;document.documentElement.dataset.theme=TH;
 lg.textContent=L=="ar"?"EN":"عربي";hdl.style.display=DL_URL?"":"none";hdl.href=DL_URL;hdl.textContent=(innerWidth<700?(L=="ar"?"تحميل":"Download"):T[L].dlOn)+"";
