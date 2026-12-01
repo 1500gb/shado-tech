@@ -6,7 +6,7 @@ let L=localStorage.l||"ar",TH=localStorage.t||"dark";const VERSION="v0.4 \u00b7 
 function img(k,alt){return `<img alt="${alt}" src="${(window.__I&&(window.__I[k+"-"+L]||window.__I[k+"-"+L+".webp"]))||`img/${k}-${L}.webp`}" onerror="this.remove()">`}
 function applyTh(){document.documentElement.dataset.theme=TH;th.textContent=TH=="dark"?"\u2600":"\u263E"}
 function render(){applyTh();const t=T[L];document.documentElement.lang=L;document.documentElement.dir=t.dir;home.textContent=L=="ar"?"\u2190 الصفحة الرئيسية":"Home \u2192";pr.textContent=L=="ar"?"طباعة / PDF":"Print / PDF";lg.textContent=L=="ar"?"EN":"عربي";
-let n=0;let h=`<h1>Shado Tech</h1><p>${t.hero[0]}<br>${t.ver}: ${VERSION}</p><h2>${++n}. ${t.startH}</h2><p>${t.startP}</p>`;
+let n=0;let h=`<h1>Shado Tech</h1><p>${t.hero[0]}</p><h2>${++n}. ${t.startH}</h2><p>${t.startP}</p>`;
 h+=t.start.map((s,i)=>`<h3>${i+1}. ${s[0]}</h3><p>${s[1]}</p>${s[3].map(k=>img(k,s[2])).join("")}`).join("");
 h+=`<h2>${++n}. ${t.galH}</h2>`+t.gal.map((g,i)=>`<h3>${n}.${i+1} ${g[0]}</h3><p>${g[1]}</p>${img("gal-"+(i+1),g[0])}${g[2].length?"<ul>"+g[2].map(x=>`<li>${x}</li>`).join("")+"</ul>":""}`).join("");
 h+=`<h2>${++n}. ${t.tasksH}</h2>`+t.tasks.map(x=>`<h3>${x[0]}</h3><p>${x[1]}</p>`).join("");
