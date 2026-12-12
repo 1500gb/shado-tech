@@ -1,10 +1,10 @@
 {
-  "version": "2.8.1",
+  "version": "2.8.3",
   "min_version": "1.9.16",
-  "released_at": "2026-12-12T16:42:40Z",
-  "url": "https://github.com/1500gb/shado-tech/releases/download/2.8.1/ShadoTech.exe",
-  "size_bytes": 22134784,
-  "sha256": "f61ab7318ac7418b329a404a3fcb4462fb421eb7f16d1fdec5740fda2f4e6bf3",
-  "notes_ar": "تحديث 2.8.1: إعدادات طباعة الاستيكر بقت أوضح — مقاس 50×30 هو الافتراضي، والرول 80 مم اتشال من القائمة، وورقة A4 مكتوب عليها إنها ورق عادي، وسطر صغير تحت زرار الطباعة بيقول هيتطبع إيه. التاريخ على الاستيكر بقى على سطر الاستلام وبصيغة يوم/شهر/سنة، والهوامش اتظبطت عشان ما يتقصش حاجة عند القص. وكمان: حسابات الموظفين بقت في الإعدادات، ورسالة تغيير كلمة سر الموظف بقت تظهر على سطر الموظف نفسه. البرنامج ما بيعملش تحديث لنفسه: بيقولك فيه نسخة أحدث وبيفتحلك صفحة التحميل.",
-  "notes_en": "Update 2.8.1: clearer sticker print settings — 50x30 is the default size, the 80 mm roll is gone from the list, A4 is labelled as plain paper, and a short line under the print button says what will print. The date now shares the intake line as DD/MM/YYYY and the margins were widened so nothing is cut at the trim. Staff accounts now live in Settings, and the staff password-change message appears on the employee's own row. The app never updates itself: it tells you a newer version exists and opens the download page."
+  "released_at": "2026-12-12T19:11:30Z",
+  "url": "https://github.com/1500gb/shado-tech/releases/download/2.8.3/ShadoTech.exe",
+  "size_bytes": 22137344,
+  "sha256": "bd02a637783a68dae83c3ecb1829cea5ea7a9e1c214ca662b1eefd231ed9cc76",
+  "notes_ar": "تحديث 2.8.3: رسالة تغيير كلمة سر الموظف بقت تظهر على سطر الموظف نفسه، وبتفضل ظاهرة بعد الحفظ، وصندوق كلمة السر الجديدة بيفضل مفتوح حتى لو الشاشة حدّثت القائمة وهو مفتوح. وتنبيه النسخة الجديدة بقى بيقرا من مكان مضمون يفتح عند أي جهاز، ولو ملف التوقيع اتأخر عن الميعاد بيتجرّب كام مرة قبل ما يسكت. البرنامج ما بيعملش تحديث لنفسه: بيقولك فيه نسخة أحدث وبيفتحلك صفحة التحميل.",
+  "notes_en": "Update 2.8.3: the staff password-change message now appears on the employee's own row and stays visible after saving, and the new-password box stays open even if the screen refreshes the list while it is open. The update notice now reads from a host that answers any machine, and a signature file that has not arrived yet is retried a few times before giving up. The app never updates itself: it tells you a newer version exists and opens the download page."
 }
